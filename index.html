@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RISE Program</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#003366',
+                        gold: '#FFC72C',
+                        cyan: '#00BCD4',
+                        orange: '#FF8C00',
+                    },
+                    fontFamily: {
+                        'heading': ['Merriweather', 'serif'],
+                        'body': ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>::-webkit-scrollbar { display: none;}</style>
+</head>
+<body class="font-body bg-white">
+
+<header id="header" class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto px-6">
+        <div class="flex items-center justify-between py-4">
+            <div class="flex items-center space-x-12">
+                <a href="#" class="flex items-center">
+                    <img src="https://inflightflix.aero/wp-content/uploads/2025/04/iff-logo-long.png" width="150px" height="=100px;">
+                    <!-- <div class="text-3xl font-heading font-bold text-navy">RISE</div>
+                    <span class="ml-2 text-sm text-cyan font-medium">by InflightFlix</span> -->
+                </a>
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-navy font-medium transition">About</a>
+                    <a href="#program" class="text-gray-700 hover:text-navy font-medium transition">Program</a>
+                    <a href="#partners" class="text-gray-700 hover:text-navy font-medium transition">Partners</a>
+                    <a href="#roi" class="text-gray-700 hover:text-navy font-medium transition">ROI Calculator</a>
+                    <a href="#case-studies" class="text-gray-700 hover:text-navy font-medium transition">Case Studies</a>
+                    <a href="#resources" class="text-gray-700 hover:text-navy font-medium transition">Resources</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#contact" class="hidden md:block text-navy font-medium hover:text-cyan transition">Contact Us</a>
+                <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="bg-orange text-white px-6 py-3 rounded-full font-bold hover:bg-opacity-90 transition shadow-lg">
+                    Book Now
+                </button>
+                <button class="lg:hidden text-navy text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="hero-section" class="relative h-[800px] bg-gradient-to-br from-navy via-blue-900 to-cyan overflow-hidden mt-20">
+    <div class="absolute inset-0 opacity-70">
+        <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3202063be4-57224879d1848e9b9f8b.png" alt="airplane interior with passengers looking at entertainment screens, modern aviation photography" />
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-r from-navy/90 to-transparent"></div>
+    <div class="container mx-auto px-6 h-full flex items-center relative z-10">
+        <div class="max-w-4xl">
+            <div class="inline-block bg-gold/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                <span class="text-gold font-bold text-sm tracking-wider">WORLD'S FIRST INFLIGHT STRATEGY-AS-A-SERVICE</span>
+            </div>
+            <h1 class="text-6xl lg:text-7xl font-heading font-bold text-white mb-6 leading-tight">
+                Connecting Passengers <br/>
+                <span class="text-gold">and Places</span>
+            </h1>
+            <p class="text-xl text-gray-200 mb-8 leading-relaxed max-w-2xl">
+                Transform how destinations reach, engage, and inspire real travelers with RISE — Reasons to Visit Inflight Strategic Execution Program
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="bg-orange text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-opacity-90 transition shadow-2xl flex items-center">
+                    <i class="fa-solid fa-calendar-check mr-3"></i>
+                    Schedule Strategy Call
+                </button>
+                <a href="#program" class="bg-white/10 backdrop-blur-sm text-white border-2 border-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition flex items-center">
+                    <i class="fa-solid fa-play-circle mr-3"></i>
+                    Watch Demo
+                </a>
+            </div>
+            <div class="grid grid-cols-3 gap-8 mt-16 max-w-2xl">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold mb-2">114</div>
+                    <div class="text-gray-300 text-sm">Partner Airlines</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold mb-2">2.3B</div>
+                    <div class="text-gray-300 text-sm">Annual Passengers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold mb-2">100%</div>
+                    <div class="text-gray-300 text-sm">Verified Travelers</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+</section>
+
+<section id="value-proposition" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Why RISE Program?</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">The only comprehensive inflight marketing strategy designed specifically for State and Local Destination Marketing Organizations</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-orange/10 rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-bullseye text-3xl text-orange"></i>
+                </div>
+                <h3 class="text-2xl font-heading font-bold text-navy mb-4">Zero Ad Waste</h3>
+                <p class="text-gray-600 leading-relaxed">100% verified travelers with proven air access to your destination. No impressions wasted on non-travelers.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-cyan/10 rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-clock text-3xl text-cyan"></i>
+                </div>
+                <h3 class="text-2xl font-heading font-bold text-navy mb-4">Captive Audience</h3>
+                <p class="text-gray-600 leading-relaxed">2-18 hours of dwell time with passengers actively engaged in planning their next adventure.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-gold/10 rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-lightbulb text-3xl text-gold"></i>
+                </div>
+                <h3 class="text-2xl font-heading font-bold text-navy mb-4">Pre-Search Inspiration</h3>
+                <p class="text-gray-600 leading-relaxed">Reach travelers before they hit Google. Influence destination decisions at the dream stage.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-navy/10 rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-rocket text-3xl text-navy"></i>
+                </div>
+                <h3 class="text-2xl font-heading font-bold text-navy mb-4">First-Mover Advantage</h3>
+                <p class="text-gray-600 leading-relaxed">Only 5% of DMOs have an inflight strategy. Be ahead of the curve and own this untapped channel.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block bg-cyan/10 px-4 py-2 rounded-full mb-6">
+                    <span class="text-cyan font-bold text-sm tracking-wider">ABOUT RISE PROGRAM</span>
+                </div>
+                <h2 class="text-5xl font-heading font-bold text-navy mb-6">Mission & Vision</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-orange/10 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-bullseye text-orange text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Mission</h3>
+                            <p class="text-gray-600 leading-relaxed">To inspire passengers to visit great places through strategic inflight content that informs, entertains, and converts interest to intent.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-cyan/10 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-eye text-cyan text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Vision</h3>
+                            <p class="text-gray-600 leading-relaxed">To create a central destination content platform for inflight entertainment via partnerships with leading destination marketers and inflight entertainment suppliers, providing airlines with destination content in globally consistent formats.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-gold/10 rounded-full flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-heart text-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy mb-2">Core Values</h3>
+                            <ul class="text-gray-600 leading-relaxed space-y-2">
+                                <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Turnkey inflight strategy as a service</li>
+                                <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Unlock inflight entertainment industry access</li>
+                                <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Globally consistent content formats</li>
+                                <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Destination DAM platform</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl h-[600px]">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/8d3199019f-22ce035f6789dbda5cb7.png" alt="destination marketing team analyzing inflight entertainment data on screens, modern office environment, professional photography" />
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-orange text-white p-8 rounded-2xl shadow-2xl max-w-xs">
+                    <div class="text-4xl font-bold mb-2">7</div>
+                    <div class="text-sm">Strategic Partners</div>
+                    <div class="text-xs mt-2 opacity-90">Connecting to 114 airlines worldwide</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="program" class="py-24 bg-gradient-to-br from-navy to-blue-900 text-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold mb-6">The RISE Program Framework</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">A comprehensive, turnkey solution for destination marketing organizations</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="text-6xl font-bold text-gold mb-4">01</div>
+                <h3 class="text-2xl font-heading font-bold mb-4">Pre-Approved Content Blueprint</h3>
+                <p class="text-gray-300 leading-relaxed">Ready-to-deploy content framework specifically designed for inflight entertainment systems across all major carriers.</p>
+                <div class="mt-6 pt-6 border-t border-white/20">
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Format specifications</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Technical requirements</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Content guidelines</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="text-6xl font-bold text-gold mb-4">02</div>
+                <h3 class="text-2xl font-heading font-bold mb-4">Content Asset Management Platform</h3>
+                <p class="text-gray-300 leading-relaxed">Centralized DAM system for destinations to manage and distribute content assets to inflight suppliers seamlessly.</p>
+                <div class="mt-6 pt-6 border-t border-white/20">
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Cloud-based storage</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Version control</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Multi-user access</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="text-6xl font-bold text-gold mb-4">03</div>
+                <h3 class="text-2xl font-heading font-bold mb-4">Partnership Network</h3>
+                <p class="text-gray-300 leading-relaxed">Access to 7 strategic partners managing content for 114 airlines reaching 2.3 billion passengers annually.</p>
+                <div class="mt-6 pt-6 border-t border-white/20">
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Direct airline access</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Global distribution</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Market alignment</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="text-6xl font-bold text-gold mb-4">04</div>
+                <h3 class="text-2xl font-heading font-bold mb-4">Strategic ROI Calculator</h3>
+                <p class="text-gray-300 leading-relaxed">Proprietary tool to measure and prove return on investment for your inflight marketing campaigns.</p>
+                <div class="mt-6 pt-6 border-t border-white/20">
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Real-time analytics</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Performance metrics</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-cyan mr-2"></i> Conversion tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="partners" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Strategic Partnership Network</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Connecting you to the world's leading inflight entertainment suppliers and airlines</p>
+        </div>
+        <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl p-12 shadow-2xl">
+            <div class="grid md:grid-cols-3 gap-12 mb-16">
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-orange/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-handshake text-5xl text-orange"></i>
+                    </div>
+                    <div class="text-5xl font-bold text-navy mb-2">7</div>
+                    <div class="text-lg text-gray-600 font-medium">Strategic Partners</div>
+                    <p class="text-sm text-gray-500 mt-2">Leading inflight entertainment suppliers</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-cyan/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-plane text-5xl text-cyan"></i>
+                    </div>
+                    <div class="text-5xl font-bold text-navy mb-2">114</div>
+                    <div class="text-lg text-gray-600 font-medium">Partner Airlines</div>
+                    <p class="text-sm text-gray-500 mt-2">Global coverage across all continents</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gold/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-users text-5xl text-gold"></i>
+                    </div>
+                    <div class="text-5xl font-bold text-navy mb-2">2.3B</div>
+                    <div class="text-lg text-gray-600 font-medium">Annual Passengers</div>
+                    <p class="text-sm text-gray-500 mt-2">Verified travelers with air access</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-12">
+                <h3 class="text-2xl font-heading font-bold text-navy mb-8 text-center">Partnership Benefits</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-orange"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Direct Airline Access</h4>
+                            <p class="text-sm text-gray-600">Bypass traditional barriers to entry</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-cyan/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-cyan"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Market Alignment</h4>
+                            <p class="text-sm text-gray-600">Target specific routes and demographics</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-gold/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-gold"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Content Distribution</h4>
+                            <p class="text-sm text-gray-600">Seamless multi-airline deployment</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-orange"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Technical Support</h4>
+                            <p class="text-sm text-gray-600">Full implementation assistance</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-cyan/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-cyan"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Performance Analytics</h4>
+                            <p class="text-sm text-gray-600">Real-time campaign insights</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 bg-gold/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-check text-gold"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy mb-1">Ongoing Optimization</h4>
+                            <p class="text-sm text-gray-600">Continuous improvement strategies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="roi" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-orange/10 px-4 py-2 rounded-full mb-6">
+                <span class="text-orange font-bold text-sm tracking-wider">PROVE YOUR ROI</span>
+            </div>
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Strategic ROI Calculator</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Calculate your potential return on investment with our interactive tool</p>
+        </div>
+        
+        <div class="max-w-6xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid lg:grid-cols-2">
+                    <div class="bg-gradient-to-br from-navy to-blue-900 text-white p-12">
+                        <h3 class="text-3xl font-heading font-bold mb-8">Input Your Data</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-bold mb-3">Annual Marketing Budget ($)</label>
+                                <input type="number" id="marketingBudget" class="w-full px-4 py-3 bg-white/10 border-2 border-white/20 rounded-lg text-white placeholder-white/50 focus:border-gold focus:outline-none transition" placeholder="500000" value="500000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-3">% Allocated to Inflight</label>
+                                <input type="number" id="inflightPercent" class="w-full px-4 py-3 bg-white/10 border-2 border-white/20 rounded-lg text-white placeholder-white/50 focus:border-gold focus:outline-none transition" placeholder="20" value="20" min="0" max="100" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-3">Target Airlines/Routes</label>
+                                <input type="number" id="targetRoutes" class="w-full px-4 py-3 bg-white/10 border-2 border-white/20 rounded-lg text-white placeholder-white/50 focus:border-gold focus:outline-none transition" placeholder="15" value="15" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-3">Expected Monthly Impressions</label>
+                                <input type="number" id="impressions" class="w-full px-4 py-3 bg-white/10 border-2 border-white/20 rounded-lg text-white placeholder-white/50 focus:border-gold focus:outline-none transition" placeholder="2000000" value="2000000" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-3">Avg. Visitor Spend ($)</label>
+                                <input type="number" id="visitorSpend" class="w-full px-4 py-3 bg-white/10 border-2 border-white/20 rounded-lg text-white placeholder-white/50 focus:border-gold focus:outline-none transition" placeholder="1200" value="1200" />
+                            </div>
+                            <button onclick="calculateROI()" class="w-full bg-orange text-white py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition shadow-lg">
+                                <i class="fa-solid fa-calculator mr-2"></i>
+                                Calculate ROI
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="p-12">
+                        <h3 class="text-3xl font-heading font-bold text-navy mb-8">Projected Results</h3>
+                        <div class="space-y-6">
+                            <div class="bg-orange/10 rounded-2xl p-6">
+                                <div class="text-sm text-gray-600 mb-2">Campaign Investment</div>
+                                <div class="text-4xl font-bold text-orange" id="investment">$100,000</div>
+                            </div>
+                            <div class="bg-cyan/10 rounded-2xl p-6">
+                                <div class="text-sm text-gray-600 mb-2">Estimated New Visitors</div>
+                                <div class="text-4xl font-bold text-cyan" id="newVisitors">12,000</div>
+                            </div>
+                            <div class="bg-gold/10 rounded-2xl p-6">
+                                <div class="text-sm text-gray-600 mb-2">Generated Revenue</div>
+                                <div class="text-4xl font-bold text-gold" id="revenue">$14,400,000</div>
+                            </div>
+                            <div class="bg-navy/10 rounded-2xl p-6">
+                                <div class="text-sm text-gray-600 mb-2">Return on Investment</div>
+                                <div class="text-4xl font-bold text-navy" id="roi">14,300%</div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-8 border-t border-gray-200">
+                            <h4 class="font-bold text-navy mb-4">Key Assumptions</h4>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-cyan mr-2 mt-1"></i>
+                                    <span>0.5% conversion rate from impressions to visitors</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-cyan mr-2 mt-1"></i>
+                                    <span>100% verified travelers with air access</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-cyan mr-2 mt-1"></i>
+                                    <span>12-month campaign duration</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="video-section" class="py-24 bg-navy text-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold mb-6">See RISE in Action</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Watch how destination marketing organizations are transforming their strategies with RISE</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white/10 backdrop-blur-sm rounded-3xl overflow-hidden shadow-2xl">
+                <div class="relative h-[400px] bg-gray-900">
+                    <img class="w-full h-full object-cover opacity-50" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d0627014ba-f083bcd55081875c5493.png" alt="professional video production setup with destination marketing content on screens, cinematic lighting" />
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-orange rounded-full flex items-center justify-center hover:scale-110 transition shadow-2xl">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-heading font-bold mb-3">RISE Platform Overview</h3>
+                    <p class="text-gray-300 mb-4">Discover how our comprehensive platform streamlines inflight content strategy from creation to distribution.</p>
+                    <div class="flex items-center text-sm text-gray-400">
+                        <i class="fa-solid fa-clock mr-2"></i>
+                        <span>8:45 minutes</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-3xl overflow-hidden shadow-2xl">
+                <div class="relative h-[400px] bg-gray-900">
+                    <img class="w-full h-full object-cover opacity-50" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/98cf9578a8-b6b25b5042185cfcf19e.png" alt="DMO marketing team celebrating success with analytics dashboard showing positive results, modern office" />
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-orange rounded-full flex items-center justify-center hover:scale-110 transition shadow-2xl">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-heading font-bold mb-3">DMO Success Stories</h3>
+                    <p class="text-gray-300 mb-4">Hear directly from destination marketing organizations about their results and experiences with RISE.</p>
+                    <div class="flex items-center text-sm text-gray-400">
+                        <i class="fa-solid fa-clock mr-2"></i>
+                        <span>12:30 minutes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="case-studies" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Success Stories</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Real results from destinations that partnered with RISE</p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl overflow-hidden shadow-xl">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/543d4c852d-0b463c2fb66a34a1cd8d.png" alt="beautiful coastal destination with pristine beaches and turquoise water, travel photography" />
+                </div>
+                <div class="p-8">
+                    <div class="inline-block bg-orange/10 px-3 py-1 rounded-full text-orange text-xs font-bold mb-4">STATE DMO</div>
+                    <h3 class="text-2xl font-heading font-bold text-navy mb-4">Southeast Coastal Tourism Board</h3>
+                    <p class="text-gray-600 mb-6">Achieved 340% increase in international visitor inquiries within 6 months of RISE implementation across 23 airline routes.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-orange/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-orange">340%</div>
+                            <div class="text-xs text-gray-600">Inquiry Increase</div>
+                        </div>
+                        <div class="bg-cyan/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-cyan">23</div>
+                            <div class="text-xs text-gray-600">Airline Routes</div>
+                        </div>
+                    </div>
+                    <a href="#" class="text-orange font-bold flex items-center hover:underline">
+                        Read Full Case Study <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl overflow-hidden shadow-xl">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/008f249c45-99718e92983bc6ce1b8b.png" alt="mountain resort destination with skiing and winter activities, professional travel photography" />
+                </div>
+                <div class="p-8">
+                    <div class="inline-block bg-cyan/10 px-3 py-1 rounded-full text-cyan text-xs font-bold mb-4">REGIONAL DMO</div>
+                    <h3 class="text-2xl font-heading font-bold text-navy mb-4">Mountain Region Tourism Alliance</h3>
+                    <p class="text-gray-600 mb-6">Generated $4.2M in trackable visitor spending from targeted inflight campaigns on 15 key winter routes.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-orange/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-orange">$4.2M</div>
+                            <div class="text-xs text-gray-600">Visitor Spending</div>
+                        </div>
+                        <div class="bg-cyan/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-cyan">15</div>
+                            <div class="text-xs text-gray-600">Winter Routes</div>
+                        </div>
+                    </div>
+                    <a href="#" class="text-cyan font-bold flex items-center hover:underline">
+                        Read Full Case Study <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-gray-50 to-white rounded-3xl overflow-hidden shadow-xl">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/02518e3b6d-d3fec4c7c67017ab31ef.png" alt="vibrant city destination with cultural attractions and urban skyline, travel photography" />
+                </div>
+                <div class="p-8">
+                    <div class="inline-block bg-gold/10 px-3 py-1 rounded-full text-gold text-xs font-bold mb-4">CITY DMO</div>
+                    <h3 class="text-2xl font-heading font-bold text-navy mb-4">Metropolitan Convention Bureau</h3>
+                    <p class="text-gray-600 mb-6">Increased convention bookings by 180% through strategic inflight content targeting business travelers on 40+ routes.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-orange/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-orange">180%</div>
+                            <div class="text-xs text-gray-600">Booking Increase</div>
+                        </div>
+                        <div class="bg-cyan/10 rounded-lg p-3 text-center">
+                            <div class="text-2xl font-bold text-cyan">40+</div>
+                            <div class="text-xs text-gray-600">Business Routes</div>
+                        </div>
+                    </div>
+                    <a href="#" class="text-gold font-bold flex items-center hover:underline">
+                        Read Full Case Study <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="roadmap" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-cyan/10 px-4 py-2 rounded-full mb-6">
+                <span class="text-cyan font-bold text-sm tracking-wider">12-MONTH ROADMAP</span>
+            </div>
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Execution & Deliverables Timeline</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">A comprehensive roadmap from strategy to full-scale inflight deployment</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto">
+            <div class="relative">
+                <div class="absolute left-8 top-0 bottom-0 w-1 bg-gradient-to-b from-orange via-cyan to-gold hidden lg:block"></div>
+                
+                <div class="space-y-8">
+                    <div class="relative pl-20">
+                        <div class="absolute left-0 w-16 h-16 bg-orange rounded-full flex items-center justify-center text-white font-bold text-xl shadow-xl">Q1</div>
+                        <div class="bg-gradient-to-br from-orange/5 to-white rounded-2xl p-8 border-2 border-orange/20">
+                            <h3 class="text-2xl font-heading font-bold text-navy mb-4">Months 1-3: Foundation & Strategy</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <div class="text-orange font-bold mb-2">Month 1</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Discovery call & needs assessment</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Market analysis & route identification</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Budget allocation planning</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Stakeholder kickoff meeting</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-orange font-bold mb-2">Month 2</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Content strategy development</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Partnership agreements finalized</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>DAM platform setup & training</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Technical specifications review</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-orange font-bold mb-2">Month 3</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Content blueprint customization</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Airline partner introductions</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Creative brief development</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-orange mr-2 mt-1"></i><span>Q1 strategy review & approval</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-20">
+                        <div class="absolute left-0 w-16 h-16 bg-cyan rounded-full flex items-center justify-center text-white font-bold text-xl shadow-xl">Q2</div>
+                        <div class="bg-gradient-to-br from-cyan/5 to-white rounded-2xl p-8 border-2 border-cyan/20">
+                            <h3 class="text-2xl font-heading font-bold text-navy mb-4">Months 4-6: Content Production & Testing</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <div class="text-cyan font-bold mb-2">Month 4</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Video content production begins</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Photography asset collection</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Copywriting & localization</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>First content review cycle</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-cyan font-bold mb-2">Month 5</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Content formatting & encoding</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Quality assurance testing</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Pilot airline deployment (1-2 routes)</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Analytics dashboard setup</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-cyan font-bold mb-2">Month 6</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Pilot program data analysis</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Content optimization based on feedback</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Secondary content batch creation</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-cyan mr-2 mt-1"></i><span>Mid-year performance review</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-20">
+                        <div class="absolute left-0 w-16 h-16 bg-gold rounded-full flex items-center justify-center text-white font-bold text-xl shadow-xl">Q3</div>
+                        <div class="bg-gradient-to-br from-gold/5 to-white rounded-2xl p-8 border-2 border-gold/20">
+                            <h3 class="text-2xl font-heading font-bold text-navy mb-4">Months 7-9: Scale & Distribution</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <div class="text-gold font-bold mb-2">Month 7</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Full network deployment (15+ routes)</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Multi-airline content distribution</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Regional targeting activation</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Weekly performance monitoring</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-gold font-bold mb-2">Month 8</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Seasonal content variations launch</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>A/B testing implementation</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Engagement metrics analysis</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Partner airline feedback sessions</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-gold font-bold mb-2">Month 9</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Campaign expansion to new routes</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>ROI preliminary calculations</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Content library updates</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-gold mr-2 mt-1"></i><span>Q3 comprehensive report</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-20">
+                        <div class="absolute left-0 w-16 h-16 bg-navy rounded-full flex items-center justify-center text-white font-bold text-xl shadow-xl">Q4</div>
+                        <div class="bg-gradient-to-br from-navy/5 to-white rounded-2xl p-8 border-2 border-navy/20">
+                            <h3 class="text-2xl font-heading font-bold text-navy mb-4">Months 10-12: Optimization & Renewal Planning</h3>
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div>
+                                    <div class="text-navy font-bold mb-2">Month 10</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Peak season content refresh</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Advanced analytics deep dive</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Conversion tracking refinement</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Stakeholder presentation prep</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-navy font-bold mb-2">Month 11</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Final ROI calculations & reporting</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Year-end campaign optimization</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Success stories documentation</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Partner satisfaction surveys</span></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-navy font-bold mb-2">Month 12</div>
+                                    <ul class="space-y-2 text-sm text-gray-600">
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Annual performance review</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Year 2 strategy development</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Contract renewal discussions</span></li>
+                                        <li class="flex items-start"><i class="fa-solid fa-check text-navy mr-2 mt-1"></i><span>Year-end team celebration</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="process" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">How RISE Works</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">A streamlined 5-step process from strategy to execution</p>
+        </div>
+        <div class="relative">
+            <div class="absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-orange via-cyan to-gold transform -translate-y-1/2 hidden lg:block"></div>
+            <div class="grid md:grid-cols-5 gap-8 relative">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-orange rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl relative z-10">
+                        <span class="text-3xl font-bold text-white">1</span>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-navy mb-3">Discovery Call</h3>
+                    <p class="text-gray-600 text-sm">Initial consultation to understand your destination, goals, and target markets</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-cyan rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl relative z-10">
+                        <span class="text-3xl font-bold text-white">2</span>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-navy mb-3">Strategy Development</h3>
+                    <p class="text-gray-600 text-sm">Custom inflight marketing strategy aligned with your KPIs and budget</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-gold rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl relative z-10">
+                        <span class="text-3xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-navy mb-3">Content Creation</h3>
+                    <p class="text-gray-600 text-sm">Develop compelling "Reasons to Visit" content using our proven blueprint</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-orange rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl relative z-10">
+                        <span class="text-3xl font-bold text-white">4</span>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-navy mb-3">Distribution</h3>
+                    <p class="text-gray-600 text-sm">Deploy content across targeted airline routes through our partner network</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-cyan rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl relative z-10">
+                        <span class="text-3xl font-bold text-white">5</span>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-navy mb-3">Optimization</h3>
+                    <p class="text-gray-600 text-sm">Monitor performance, analyze ROI, and continuously optimize campaigns</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-16">
+            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="bg-orange text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-opacity-90 transition shadow-xl">
+                Start Your RISE Journey
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="resources" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Resources & Downloads</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Access comprehensive guides, presentations, and tools to understand RISE better</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-gradient-to-br from-orange/5 to-white rounded-2xl p-8 border-2 border-orange/20 hover:border-orange transition shadow-lg">
+                <div class="w-16 h-16 bg-orange/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-file-pdf text-3xl text-orange"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">Brand Guidelines</h3>
+                <p class="text-gray-600 mb-6 text-sm">Complete visual identity and brand platform documentation for InflightFlix and RISE Program.</p>
+                <a href="#" class="inline-flex items-center text-orange font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Download PDF
+                </a>
+            </div>
+            <div class="bg-gradient-to-br from-cyan/5 to-white rounded-2xl p-8 border-2 border-cyan/20 hover:border-cyan transition shadow-lg">
+                <div class="w-16 h-16 bg-cyan/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-presentation-screen text-3xl text-cyan"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">Sales Deck</h3>
+                <p class="text-gray-600 mb-6 text-sm">Comprehensive presentation deck showcasing RISE program benefits and case studies.</p>
+                <a href="#" class="inline-flex items-center text-cyan font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Download Deck
+                </a>
+            </div>
+            <div class="bg-gradient-to-br from-gold/5 to-white rounded-2xl p-8 border-2 border-gold/20 hover:border-gold transition shadow-lg">
+                <div class="w-16 h-16 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-file-spreadsheet text-3xl text-gold"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">ROI Calculator</h3>
+                <p class="text-gray-600 mb-6 text-sm">Interactive spreadsheet to calculate potential return on investment for your destination.</p>
+                <a href="#" class="inline-flex items-center text-gold font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Download Tool
+                </a>
+            </div>
+            <div class="bg-gradient-to-br from-navy/5 to-white rounded-2xl p-8 border-2 border-navy/20 hover:border-navy transition shadow-lg">
+                <div class="w-16 h-16 bg-navy/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-book text-3xl text-navy"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">Content Blueprint</h3>
+                <p class="text-gray-600 mb-6 text-sm">Detailed guide for creating inflight-ready destination content that converts.</p>
+                <a href="#" class="inline-flex items-center text-navy font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Download Guide
+                </a>
+            </div>
+            <div class="bg-gradient-to-br from-orange/5 to-white rounded-2xl p-8 border-2 border-orange/20 hover:border-orange transition shadow-lg">
+                <div class="w-16 h-16 bg-orange/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-chart-bar text-3xl text-orange"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">DMO Proposals</h3>
+                <p class="text-gray-600 mb-6 text-sm">Sample state and local DMO proposals with customizable templates.</p>
+                <a href="#" class="inline-flex items-center text-orange font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Access Folder
+                </a>
+            </div>
+            <div class="bg-gradient-to-br from-cyan/5 to-white rounded-2xl p-8 border-2 border-cyan/20 hover:border-cyan transition shadow-lg">
+                <div class="w-16 h-16 bg-cyan/10 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-images text-3xl text-cyan"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-navy mb-3">Image Library</h3>
+                <p class="text-gray-600 mb-6 text-sm">High-resolution brand assets, logos, and marketing materials for partners.</p>
+                <a href="#" class="inline-flex items-center text-cyan font-bold hover:underline">
+                    <i class="fa-solid fa-download mr-2"></i>
+                    Browse Library
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials" class="py-24 bg-gradient-to-br from-navy to-blue-900 text-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold mb-6">What DMOs Say About RISE</h2>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Trusted by leading destination marketing organizations worldwide</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="flex items-center mb-6">
+                    <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-5.jpeg" alt="Sarah" class="w-16 h-16 rounded-full mr-4 object-cover" />
+                    <div>
+                        <div class="font-bold text-lg">Sarah Mitchell</div>
+                        <div class="text-sm text-gray-300">Director of Marketing</div>
+                        <div class="text-xs text-gold">State Tourism Board</div>
+                    </div>
+                </div>
+                <div class="flex mb-4">
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                </div>
+                <p class="text-gray-200 italic">"RISE transformed our approach to destination marketing. The ROI we've seen from inflight campaigns far exceeds traditional digital channels. Martin and the team made implementation seamless."</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="flex items-center mb-6">
+                    <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images.jpeg" alt="David" class="w-16 h-16 rounded-full mr-4 object-cover" />
+                    <div>
+                        <div class="font-bold text-lg">David Chen</div>
+                        <div class="text-sm text-gray-300">CEO</div>
+                        <div class="text-xs text-gold">Regional Tourism Alliance</div>
+                    </div>
+                </div>
+                <div class="flex mb-4">
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                </div>
+                <p class="text-gray-200 italic">"The partnership network and pre-approved content blueprint saved us months of work. We're now reaching millions of verified travelers on routes that matter most to our destination."</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                <div class="flex items-center mb-6">
+                    <img src="https://leanlivingjourney.com/wp-content/uploads/2025/10/images-6.jpeg" alt="Jennifer" class="w-16 h-16 rounded-full mr-4 object-cover" />
+                    <div>
+                        <div class="font-bold text-lg">Jennifer Rodriguez</div>
+                        <div class="text-sm text-gray-300">VP of Strategy</div>
+                        <div class="text-xs text-gold">City Convention Bureau</div>
+                    </div>
+                </div>
+                <div class="flex mb-4">
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                    <i class="fa-solid fa-star text-gold"></i>
+                </div>
+                <p class="text-gray-200 italic">"Finally, a way to prove ROI on our marketing spend! The strategic calculator and real-time analytics give us the data we need to justify budget allocation to inflight channels."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-heading font-bold text-navy mb-6">Frequently Asked Questions</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Everything you need to know about partnering with RISE</p>
+        </div>
+        <div class="max-w-4xl mx-auto space-y-4">
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">What makes RISE different from traditional advertising?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+                <div class="px-8 pb-6">
+                    <p class="text-gray-600 leading-relaxed">RISE targets 100% verified travelers with proven air access to your destination. Unlike traditional advertising where you pay for impressions from people who may never travel, every person who sees your content on an inflight entertainment system is already traveling and actively planning their next destination.</p>
+                </div>
+            </div>
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">How long does implementation take?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+            </div>
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">What is the minimum budget required?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+            </div>
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">Can we target specific airline routes?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+            </div>
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">How do you measure ROI?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+            </div>
+            <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                <button class="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-gray-100 transition">
+                    <span class="text-xl font-bold text-navy">Do you provide content creation services?</span>
+                    <i class="fa-solid fa-chevron-down text-orange text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-24 bg-gradient-to-br from-gray-50 to-white">
+    <div class="container mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block bg-orange/10 px-4 py-2 rounded-full mb-6">
+                    <span class="text-orange font-bold text-sm tracking-wider">GET IN TOUCH</span>
+                </div>
+                <h2 class="text-5xl font-heading font-bold text-navy mb-6">Ready to Transform Your Destination Marketing?</h2>
+                <p class="text-xl text-gray-600 mb-8 leading-relaxed">Let's discuss how RISE can help you reach millions of verified travelers and maximize your marketing ROI.</p>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-user text-orange text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-navy mb-1">Martin O'Regan</div>
+                            <div class="text-gray-600 text-sm">CEO, InflightFlix</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-cyan/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-envelope text-cyan text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-navy mb-1">Email</div>
+                            <a href="mailto:martin@inflightflix.aero" class="text-cyan hover:underline">martin@inflightflix.aero</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-gold/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-phone text-gold text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-navy mb-1">Phone</div>
+                            <a href="tel:+353861923500" class="text-gold hover:underline">+353 86 192 3500</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-navy/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                            <i class="fa-solid fa-globe text-navy text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-navy mb-1">Website</div>
+                            <a href="https://www.inflightflix.aero" target="_blank" class="text-navy hover:underline">www.inflightflix.aero</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl p-8 shadow-2xl">
+                <h3 class="text-2xl font-heading font-bold text-navy mb-6">Send Us a Message</h3>
+                <form class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-navy mb-2">First Name *</label>
+                            <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="John" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-navy mb-2">Last Name *</label>
+                            <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="Doe" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Email Address *</label>
+                        <input type="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="john@destination.com" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Organization *</label>
+                        <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="State Tourism Board" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Phone Number</label>
+                        <input type="tel" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="+1 (555) 000-0000" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Message *</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="Tell us about your destination and marketing goals..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-orange text-white py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition shadow-lg">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="cta-section" class="py-24 bg-gradient-to-r from-orange to-gold text-white">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-5xl font-heading font-bold mb-6">Start Your RISE Journey Today</h2>
+        <p class="text-2xl mb-12 max-w-3xl mx-auto">Join the 5% of DMOs leading the future of destination marketing</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <button onclick="document.getElementById('bookingModal').classList.remove('hidden')" class="bg-white text-orange px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-2xl flex items-center">
+                <i class="fa-solid fa-calendar-check mr-3"></i>
+                Book Strategy Call
+            </button>
+            <a href="#contact" class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-orange transition flex items-center">
+                <i class="fa-solid fa-envelope mr-3"></i>
+                Contact Us
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer id="footer" class="bg-navy text-white py-16">
+    <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-12 mb-12">
+            <div>
+                <img src="https://inflightflix.aero/wp-content/uploads/2025/04/iff-logo-long.png" width="150px" height="=100px;">
+                <!-- <div class="text-3xl font-heading font-bold mb-4">RISE</div> -->
+                <p class="text-gray-400 text-sm mb-4">World's first inflight strategy-as-a-service for destination marketing.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange transition">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange transition">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-orange transition">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#about" class="hover:text-gold transition">About RISE</a></li>
+                    <li><a href="#program" class="hover:text-gold transition">Program Details</a></li>
+                    <li><a href="#partners" class="hover:text-gold transition">Partners</a></li>
+                    <li><a href="#case-studies" class="hover:text-gold transition">Case Studies</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-4">Resources</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#roi" class="hover:text-gold transition">ROI Calculator</a></li>
+                    <li><a href="#resources" class="hover:text-gold transition">Downloads</a></li>
+                    <li><a href="#faq" class="hover:text-gold transition">FAQ</a></li>
+                    <li><a href="#contact" class="hover:text-gold transition">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-4">Contact</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-envelope mt-1 mr-2 text-gold"></i>
+                        <a href="mailto:martin@inflightflix.aero" class="hover:text-gold transition">martin@inflightflix.aero</a>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-phone mt-1 mr-2 text-gold"></i>
+                        <a href="tel:+353861923500" class="hover:text-gold transition">+353 86 192 3500</a>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-globe mt-1 mr-2 text-gold"></i>
+                        <a href="https://www.inflightflix.aero" target="_blank" class="hover:text-gold transition">www.inflightflix.aero</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+            <p>&copy; 2025 RISE Program by InflightFlix. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-gold transition">Privacy Policy</a>
+                <a href="#" class="hover:text-gold transition">Terms of Service</a>
+                <a href="#" class="hover:text-gold transition">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div id="bookingModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-3xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative">
+        <button onclick="document.getElementById('bookingModal').classList.add('hidden')" class="absolute top-6 right-6 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition z-10">
+            <i class="fa-solid fa-times text-gray-600"></i>
+        </button>
+        
+        <div class="grid lg:grid-cols-5">
+            <div class="lg:col-span-2 bg-gradient-to-br from-navy to-blue-900 text-white p-8 rounded-l-3xl">
+                <div class="h-full flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-orange/20 rounded-full flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-calendar-check text-3xl text-gold"></i>
+                        </div>
+                        <h3 class="text-3xl font-heading font-bold mb-4">Book Your Strategy Call</h3>
+                        <p class="text-gray-300 mb-8">Schedule a personalized consultation with our team</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-3">
+                                    <i class="fa-solid fa-clock text-gold"></i>
+                                </div>
+                                <div>
+                                    <div class="font-bold mb-1">45-Minute Session</div>
+                                    <div class="text-sm text-gray-300">In-depth discussion of your goals</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-3">
+                                    <i class="fa-solid fa-video text-gold"></i>
+                                </div>
+                                <div>
+                                    <div class="font-bold mb-1">Video or Phone</div>
+                                    <div class="text-sm text-gray-300">Your preferred meeting format</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center flex-shrink-0 mr-3">
+                                    <i class="fa-solid fa-chart-line text-gold"></i>
+                                </div>
+                                <div>
+                                    <div class="font-bold mb-1">Custom ROI Analysis</div>
+                                    <div class="text-sm text-gray-300">Tailored to your destination</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 pt-8 border-t border-white/20">
+                        <div class="text-sm text-gray-300 mb-2">Questions? Contact us directly:</div>
+                        <div class="space-y-2">
+                            <a href="mailto:martin@inflightflix.aero" class="flex items-center text-gold hover:underline text-sm">
+                                <i class="fa-solid fa-envelope mr-2"></i>
+                                martin@inflightflix.aero
+                            </a>
+                            <a href="tel:+353861923500" class="flex items-center text-gold hover:underline text-sm">
+                                <i class="fa-solid fa-phone mr-2"></i>
+                                +353 86 192 3500
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-3 p-8">
+                <h4 class="text-2xl font-heading font-bold text-navy mb-6">Your Information</h4>
+                <form id="bookingForm" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-navy mb-2">First Name *</label>
+                            <input type="text" name="firstName" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="John" required />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-navy mb-2">Last Name *</label>
+                            <input type="text" name="lastName" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="Doe" required />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Email Address *</label>
+                        <input type="email" name="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="john@destination.com" required />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Phone Number *</label>
+                        <input type="tel" name="phone" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="+1 (555) 000-0000" required />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Organization *</label>
+                        <input type="text" name="organization" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="State Tourism Board" required />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Position/Title *</label>
+                        <input type="text" name="position" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="Director of Marketing" required />
+                    </div>
+                    
+                    <div class="pt-4">
+                        <h5 class="text-lg font-bold text-navy mb-4">Preferred Meeting Time</h5>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-navy mb-2">Date *</label>
+                                <input type="date" name="date" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" required />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-navy mb-2">Time *</label>
+                                <select name="time" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" required>
+                                    <option value="">Select time</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">01:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="17:00">05:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">Meeting Format *</label>
+                        <select name="format" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" required>
+                            <option value="">Select format</option>
+                            <option value="video">Video Conference</option>
+                            <option value="phone">Phone Call</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-bold text-navy mb-2">What would you like to discuss?</label>
+                        <textarea rows="3" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-orange focus:outline-none transition" placeholder="Brief description of your goals and questions..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-orange text-white py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition shadow-lg">
+                        Confirm Booking
+                    </button>
+                    <p class="text-xs text-gray-500 text-center">By booking, you agree to receive communication from RISE Program. We respect your privacy.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.1.min.js"></script>
+<script>
+window.addEventListener('load', function() {
+    try {
+        var data = [{
+            type: 'bar',
+            x: ['Campaign Investment', 'Generated Revenue', 'Net Profit'],
+            y: [2800000, 18400000, 15600000],
+            marker: {
+                color: ['#FF8C00', '#00BCD4', '#FFC72C']
+            }
+        }];
+
+        var layout = {
+            title: {
+                text: 'ROI Performance Example',
+                font: { size: 18 }
+            },
+            xaxis: {
+                title: ''
+            },
+            yaxis: {
+                title: 'Amount (USD)',
+                tickformat: '$,.0f'
+            },
+            margin: { t: 60, r: 20, b: 60, l: 80 },
+            plot_bgcolor: '#ffffff',
+            paper_bgcolor: '#ffffff',
+            showlegend: false
+        };
+
+        var config = {
+            responsive: true,
+            displayModeBar: false,
+            displaylogo: false
+        };
+
+        Plotly.newPlot('roi-chart', data, layout, config);
+    } catch(e) {
+        document.getElementById('roi-chart').innerHTML = '<div class="flex items-center justify-center h-full text-gray-400">Chart visualization</div>';
+    }
+});
+
+function calculateROI() {
+    const marketingBudget = parseFloat(document.getElementById('marketingBudget').value) || 500000;
+    const inflightPercent = parseFloat(document.getElementById('inflightPercent').value) || 20;
+    const targetRoutes = parseInt(document.getElementById('targetRoutes').value) || 15;
+    const impressions = parseInt(document.getElementById('impressions').value) || 2000000;
+    const visitorSpend = parseFloat(document.getElementById('visitorSpend').value) || 1200;
+    
+    const campaignInvestment = (marketingBudget * inflightPercent) / 100;
+    const estimatedNewVisitors = (impressions * 0.005);
+    const generatedRevenue = estimatedNewVisitors * visitorSpend;
+    const roi = ((generatedRevenue - campaignInvestment) / campaignInvestment) * 100;
+    
+    document.getElementById('investment').textContent = '$' + campaignInvestment.toLocaleString();
+    document.getElementById('newVisitors').textContent = Math.round(estimatedNewVisitors).toLocaleString();
+    document.getElementById('revenue').textContent = '$' + generatedRevenue.toLocaleString();
+    document.getElementById('roi').textContent = roi.toLocaleString();
+}
+</script>
+
+</body>
+</html>
